@@ -1,7 +1,7 @@
 {
   "name": "WILVO Engineering Hub",
   "short_name": "WILVO Hub",
-  "description": "Generatoren en hulpmiddelen van WILVO Engineering",
+  "description": "Tools en hulpmiddelen van WILVO Engineering",
   "id": "../",
   "start_url": "../index.html",
   "scope": "../",
